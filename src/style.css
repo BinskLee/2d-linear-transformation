@@ -53,6 +53,22 @@
   -moz-appearance: textfield;
 }
 
+#matrix-panel button {
+  padding: 6px 4px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #eee;
+  font-size: 13px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+  cursor: pointer;
+}
+#matrix-panel button:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+#matrix-panel button:active {
+  background: rgba(255, 255, 255, 0.2);
+}
+
 body {
   margin: 0;
   background: #111;

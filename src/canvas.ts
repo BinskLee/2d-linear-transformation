@@ -19,7 +19,7 @@ export function setupCanvas(
 
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     onResize(ctx);
-  }
+  };
 
   window.addEventListener("resize", resize);
   resize();
